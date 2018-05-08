@@ -1,12 +1,10 @@
 SKYPE/EMAIL/SLACK
 
-Name: Micahel Bilodeau  
++ Name: Micahel Bilodeau  
 Email: mbilodeau6@hotmail.com  
++ Name: James Page  
+Email:  
++ Name: Kevin Wilkinson  
+Email: Willkillson@gmail.com  
 
-
-Name: James Page
-Email: 
-
-Name: Kevin Wilkinson
-Email: Willkillson@gmail.com
 
