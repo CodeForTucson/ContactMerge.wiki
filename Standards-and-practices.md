@@ -1,0 +1,4 @@
+- All development should be on an independent branch.
+- Least amount of code to get the test to pass.
+- Nothing gets pushed to main unless reviewed by at least one other member.
+- Nothing gets to main unless all tests pass.
