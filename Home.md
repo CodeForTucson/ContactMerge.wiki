@@ -1,4 +1,4 @@
-ContactMerge is a program developed in java that takes large data sets and combines with other data sets, that is user configurable for many different applications.
+ContactMerge is a program developed in java that takes several large data sets and merges them. This application is user configurable for many different applications.
 
 This wiki contains developmental information and collaboration resources for contact merge.
 
