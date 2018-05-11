@@ -1,3 +1,1 @@
-Welcome to the ContactMerge wiki!
-
-Info
+![UML](https://i.imgur.com/Ny5cGRF.jpg)
