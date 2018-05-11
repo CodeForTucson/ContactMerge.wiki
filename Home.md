@@ -1,1 +1,1 @@
-![UML](https://i.imgur.com/Ny5cGRF.jpg)
+This wiki contains developmental information and collaboration resources. 
