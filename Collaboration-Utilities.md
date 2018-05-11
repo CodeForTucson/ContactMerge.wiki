@@ -1,4 +1,4 @@
-[Slack](https://codefortucson.slack.com/)
+[Slack](https://codefortucson.slack.com/) - Code for Tucson slack group.
 
 [Trello](https://trello.com/b/R5JkaJ7l/contact-merger) - For individual assigned tasks.
 
