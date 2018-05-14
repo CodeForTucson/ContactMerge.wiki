@@ -1,1 +1,1 @@
-https://google.github.io/styleguide/javaguide.html
+We are using the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) for our coding standards. Any exceptions will be listed here.
